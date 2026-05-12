@@ -242,17 +242,7 @@ public class HexViewer extends JPanel
     {
         try
         {
-            switch (java.awt.Toolkit.getDefaultToolkit().getMenuShortcutKeyMask())
-            {
-                case java.awt.Event.META_MASK:
-                    return KeyEvent.META_DOWN_MASK;
-                case java.awt.Event.SHIFT_MASK:
-                    return KeyEvent.SHIFT_DOWN_MASK;
-                case java.awt.Event.ALT_MASK:
-                    return KeyEvent.ALT_DOWN_MASK;
-                default:
-                    return KeyEvent.CTRL_DOWN_MASK;
-            }
+            return java.awt.Toolkit.getDefaultToolkit().getMenuShortcutKeyMaskEx();
         }
         catch (java.awt.HeadlessException ex)
         {
